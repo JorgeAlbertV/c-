@@ -1,0 +1,14 @@
+/Users/albertovelez/Documents/dotnet4/MiAppConsola/bin/Debug/net9.0/MiAppConsola
+/Users/albertovelez/Documents/dotnet4/MiAppConsola/bin/Debug/net9.0/MiAppConsola.deps.json
+/Users/albertovelez/Documents/dotnet4/MiAppConsola/bin/Debug/net9.0/MiAppConsola.runtimeconfig.json
+/Users/albertovelez/Documents/dotnet4/MiAppConsola/bin/Debug/net9.0/MiAppConsola.dll
+/Users/albertovelez/Documents/dotnet4/MiAppConsola/bin/Debug/net9.0/MiAppConsola.pdb
+/Users/albertovelez/Documents/dotnet4/MiAppConsola/obj/Debug/net9.0/MiAppConsola.GeneratedMSBuildEditorConfig.editorconfig
+/Users/albertovelez/Documents/dotnet4/MiAppConsola/obj/Debug/net9.0/MiAppConsola.AssemblyInfoInputs.cache
+/Users/albertovelez/Documents/dotnet4/MiAppConsola/obj/Debug/net9.0/MiAppConsola.AssemblyInfo.cs
+/Users/albertovelez/Documents/dotnet4/MiAppConsola/obj/Debug/net9.0/MiAppConsola.csproj.CoreCompileInputs.cache
+/Users/albertovelez/Documents/dotnet4/MiAppConsola/obj/Debug/net9.0/MiAppConsola.dll
+/Users/albertovelez/Documents/dotnet4/MiAppConsola/obj/Debug/net9.0/refint/MiAppConsola.dll
+/Users/albertovelez/Documents/dotnet4/MiAppConsola/obj/Debug/net9.0/MiAppConsola.pdb
+/Users/albertovelez/Documents/dotnet4/MiAppConsola/obj/Debug/net9.0/MiAppConsola.genruntimeconfig.cache
+/Users/albertovelez/Documents/dotnet4/MiAppConsola/obj/Debug/net9.0/ref/MiAppConsola.dll
